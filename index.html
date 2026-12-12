@@ -9,27 +9,24 @@
   </head>
   <body>
     <nav class="navbar">
-      <a class="nav__logo" href="#">
+      <a class="nav__logo" href="#inicio">
         <span class="logo-icon">✿</span> Valluna
       </a>
-      <ul class="nav__links">
-        <li><a href="#" class="active">Inicio</a></li>
-         <li><a href ="./portafolio.html">Portafolio</a></li>
-        <li><a href="#destacados">Galerías</a></li>
-         <li> <a href="./categorias.html">Explorar Categorías</a></li>
-        <li> <a  href="#">Blog</a></li>
+
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#inicio" class="active">Inicio</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#destacados">Galería</a></li>
+        <li><a href="./portafolio.html">Portafolio</a></li>
+        <li><a href="#agendar">Agendar Trabajo</a></li>
+        <li><a href="#ubicacion">Ubicación</a></li>
       </ul>
-      <!-- 
-      <div class="nav__user">
-        <img src="./imagenes/avatar1.jpg" alt="Usuario" class="user-avatar" />
-        <img src="./imagenes/avatar2.jpg" alt="Usuario" class="user-avatar" />
-        <div class="user-avatar user-avatar--icon">👤</div>
-      </div>
-      -->
-      <button class="nav__toggle" aria-label="Abrir menú">
+
+      <button class="nav__toggle" id="btn-menu" aria-label="Abrir menú">
         <img src="./imagenes/list.svg" alt="Menú" />
       </button>
     </nav>
+   
 
     <header class="hero">
       <video class="hero__bg" autoplay loop muted playsinline>
@@ -60,5 +57,6 @@
                <a href="./portafolio.html" class="btn-informacion btn--grande">Explorar Todas las Galerías</a>
       </div>
          </section>
+       <script src="./js/app.js"></script>  
   </body>
 </html>
