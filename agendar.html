@@ -14,20 +14,109 @@
       
       </a>
       <ul class="nav__links" id="nav-links">
-        <li><a href="./index.html">Inicio</a></li>
-         <li><a href="./nosotros.html">Nosotros</a></li>
-          
-      <li><a href="./portafolio.html">Galería</a></li>
-        <li><a href="./agendar.html" class="active">Agendar Trabajo</a></li>
-        <li><a href="./contacto.html">Contacto y Ubicación</a></li>
+      
+        <li><a href="./index.html" class="active">Inicio</a></li>
+        <li><a href="./nosotros.html">Nosotros</a></li>
+        <li><a href="./galeria.html">Galería</a></li>
+        <li><a href="./portafolio.html">Portafolio</a></li>
+        <li><a href="./agendar.html">Agendar Trabajo</a></li>
       </ul>
       <button class="nav__toggle" id="btn-menu" aria-label="Abrir menú">
         <img src="./imagenes/list.svg" alt="Menú" />
       </button>
     </nav>
-    
+     
+<!-- formulario -->
+ <section class="seccion_agenda espacio_superior">
+      <div class="decoracion_dest izquierda">❀</div>
+      <div class="decoracion_dest derecha">❀</div>
 
-      
- <script src="./js/app.js"></script>
+      <div class="seccion-inner">
+        <h2>Agendar Trabajo</h2>
+
+        <div class="contenedor_agenda">
+          <!-- FORMULARIO -->
+          <div class="caja_formulario">
+            <h3>Registrar Pedido</h3>
+
+            <form id ="formularioDatos">
+              <div class=" grupo_input">
+                <label>Nombre Persona:</label>
+            <input type="text" id="nombre" required />
+                <small class ="aviso_error" id="err_nombre"></small>
+              </div>
+
+                <div class="grupo_input">
+                <label>Fecha Pedido:</label>
+                <input type="date" id="fechaPedido" required />
+                  <small class="aviso_error" id="err_fechaPedido"></small>
+            </div>
+
+              <div class="grupo_input">
+                 <label>Anticipo:</label>
+                 <input  type="number" id="anticipo" required />
+                <small class= "aviso_error" id="err_anticipo"></small>
+              </div>
+
+              <div class="grupo_input">
+                <label>Fecha Entraga:</label>
+                <input type="date" id="fechaEntrega" required />
+                <small class="aviso_error" id="err_fechaEntrega"></small>
+              </div>
+
+              <div class="grupo_input">
+                <label>Descripcion:</label>
+                <textarea id="descripcion" rows="2" required></textarea>
+                <small class="aviso_error" id="err_descripcion"></small>
+              </div>
+
+              <div class="grupo_input">
+                <label>Estatus:</label>
+                <select id="estatus">
+                  <option value="Pendiente">Pendiente</option>
+                  <option value="En Proceso">En Proceso</option>
+                  <option value="Entregado">Entregado</option>
+                </select>
+              </div>
+
+              <button type="button" id="formulario" class="boton_guardar">
+                Guardar Trabajo
+              </button>
+            </form>
+          </div>
+       <!-- TODO LOS TRABAJOS PENDIENTES -->
+          <div class="caja_pendientes">
+            <h3>Panel de Trabajos Pendientes</h3>
+
+            <table class="tabla_trabajos">
+              <thead>
+                <tr>
+                  <th>Nombre Persona</th>
+                   <th>Fecha Pedido</th>
+                    <th>Anticipo</th>
+                    <th>Fecha Entrega</th>
+                  <th>Descripción</th>
+                  <th>Estatus</th>
+                </tr>
+              </thead>
+              <tbody id="tablaTrabajos"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="pie_pagina">
+      <div class="pie_logo">✿ Valluna Estudio Fotográfico</div>
+      <p>&copy; 2026 Valluna. Todos los derechos reservados.</p>
+    </footer>
+
+
+
+    <script src="./js/app.js"></script>
+    <script src="./js/verTrabajos.js"></script>
+    <script src="./js/guardaTrabajos.js"></script>
+
+
 </body>
 </html>
