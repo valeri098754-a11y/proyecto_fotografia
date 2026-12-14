@@ -1,3 +1,4 @@
+
 # Valluna - Estudio Fotográfico
 
 Hice esta página web para **Valluna**, un estudio de fotografía de naturaleza, fauna y paisajes. La idea del proyecto es poner en practica lo aprendido y hacer que la pagina sea responsiva y que cumpla con los criterios a evaluar.
@@ -24,3 +25,4 @@ Este proyecto es para la materia de **Aplicaciones Web**.
 
 * **Valeria Anguiano Martínez**
 * Materia: Aplicaciones Web
+=======
