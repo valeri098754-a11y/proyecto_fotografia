@@ -1,0 +1,160 @@
+
+.subtitulo_galeria {
+  font-size: 0.95rem;
+  color: #5a3e3e;
+  margin-top: -25px;
+  margin-bottom: 35px;
+}
+
+.tarjeta {
+  background-color: transparent;
+  width: 100%;
+  height: 220px;
+  perspective: 1000px;
+  transition: transform 0.3s ease;
+}
+
+.tarjeta:hover {
+  transform: translateY(-5px);
+}
+
+.tarjeta_giro {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.tarjeta:hover .tarjeta_giro {
+  transform: rotateY(180deg);
+}
+
+.frente,
+.atras {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.frente {
+  background-color: #ffffff;
+  padding: 8px;
+}
+
+.frente img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+.atras {
+  background-color: #f72aa8;
+  border: 2px solid #f4a7b9;
+  color: #3d2e2e;
+  transform: rotateY(180deg);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+}
+
+.atras h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+  color: rgb(0, 0, 0);
+  margin-bottom: 8px;
+}
+
+.atras p {
+  font-size: 0.82rem;
+  color: #fff8f8;
+  margin-bottom: 4px;
+}
+
+.btn_tarjeta {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 6px 16px;
+  background-color: rgb(197, 184, 184);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.8rem;
+  border-radius: 20px;
+  transition: background 0.3s;
+}
+
+.btn_tarjeta:hover {
+  background-color: #b8a4a4;
+}
+/*paste del portafolio*/
+
+
+.titulo_categoria {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  color: #3d2e2e;
+  text-align: left;
+  margin: 35px 0 15px 0;
+  border-bottom: 2px solid #f4a7b9;
+  padding-bottom: 5px;
+}
+
+.pie_foto {
+  font-size: 0.95rem;
+  color: #f82d9d;
+  margin-top: 8px;
+}
+
+.verMas {
+  margin-top: 8px;
+  padding: 6px 15px;
+  background: rgb(221, 211, 211);
+  color: #ffffff;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+.fondo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 3000;
+  justify-content: center;
+  align-items: center;
+}
+
+.caja {
+  background: #ffbad4;
+  border: 2px solid #ffe2e9;
+  border-radius: 8px;
+  max-width: 600px;
+  width: 90%;
+  padding: 20px;
+  text-align: left;
+}
+
+.modal_fotos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.modal_fotos img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 6px;
+}

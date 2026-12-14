@@ -12,3 +12,4 @@ enlaces.forEach((enlace) => {
     navLinks.classList.remove('activo');
   });
 });
+
