@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Valluna - Portafolio</title>
+    <link rel="stylesheet" href="./css/index.css" />
+    <link rel="stylesheet" href="./css/cards.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <a class="nav__logo" href="./index.html">
+        <span class="logo-icon">✿</span> Valluna
+      </a>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="./index.html">Inicio</a></li>
+        <li><a href="./nosotros.html">Nosotros</a></li>
+        <li><a href="./galeria.html">Galería</a></li>
+        <li><a href="./portafolio.html" class="active">Portafolio</a></li>
+        <li><a href="./agendar.html">Agendar Trabajo</a></li>
+        <li><a href="./contacto.html">Contacto</a></li>
+      </ul>
+      <button class="nav__toggle" id="btn-menu" aria-label="Abrir menú">
+        <img src="./imagenes/list.svg" alt="Menú" />
+      </button>
+    </nav>
+
+    <section class="portafolio espacio_superior">
+      <div class="decoracion_dest izquierda">❀</div>
+      <div class="decoracion_dest derecha">❀</div>
+
+      <div class="seccion-inner">
+        <h2>Portafolio por Colecciones</h2>
+        <p class="subtitulo_galeria">
+          Explora nuestras series fotográficas organizadas por temática natural.
+        </p>
+
+        <!-- seccion 1 -->
+        <h3 id="paisajes" class="titulo_categoria">Paisajes y Bosques</h3>
+        <div class="portafolio-grid">
+          <div class="galeria-item">
+            <img src="./imagenes/536983955590604857.jpg" alt="Bosque" />
+            <p class="pie_foto">Niebla entre Pinos</p>
+            <button type="button" class="verMas">Ver colección</button>
+          </div>
+          <div class="galeria-item">
+            <img src="./imagenes/galaxia.jpg" alt="Cielo Nocturno" />
+            <p class="pie_foto">Noche Estrellada</p>
+            <button type="button" class="verMas">Ver colección</button>
+          </div>
+          <div class="galeria-item">
+            <img src="./imagenes/lavanda1.jpg" alt="Campos de Lavanda" />
+            <p class="pie_foto">Tarde de Lavanda</p>
+            <button type="button" class="verMas">Ver colección</button>
+          </div>
+        </div>
+
+        <!-- seccion 2 -->
+        <h3 id="fauna" class="titulo_categoria">Fauna Silvestre</h3>
+        <div class="portafolio-grid">
+          <div class="galeria-item">
+            <img src="./imagenes/alas2.jpg" alt="Colibrí" />
+            <p class="pie_foto">Vuelo Esmeralda</p>
+            <button type="button" class="verMas">Ver colección</button>
+          </div>
+          <div class="galeria-item">
+            <img src="./imagenes/mirada4.jpg" alt="Zorro" />
+            <p class="pie_foto">Mirada del Bosque</p>
+            <button type="button" class="verMas">Ver colección</button>
+          </div>
+          <div class="galeria-item">
+            <img src="./imagenes/fauna2.jpg" alt="Tigre" />
+            <p class="pie_foto">Fuerza Silvestre</p>
+            <button type="button" class="verMas">Ver colección</button>
+          </div>
+        </div>
+
+        <!-- seccion3 -->
+        <h3 id=" detalles"   class="titulo_categoria">Detalles y Texturas</h3>
+        <div class ="portafolio-grid">
+          <div class="galeria-item">
+              <img src="./imagenes/gotas4.jpg" alt="Telaraña" />
+            <p class="pie_foto">Rocio Matutino</p>
+             <button type="button" class="verMas">Ver coleccion</button>
+          </div>
+
+
+          <div  class="galeria-item">
+        <img  src="./imagenes/mar3.jpg" alt="Coral Marino" />
+        <p class=" pie_foto">Jardín Marino</p>
+        <button type="button" class="verMas">Ver coleccion</button>
+          </div>
+
+
+          <div class="galeria-item">
+            <img src="./imagenes/primavera4.jpg" alt="Detalle Floral" />
+            <p class="pie_foto">Luz de Primavera</p>
+            <button type="button" class="verMas">Ver coleccion</button>
+          </div>
+        </div>
+
+        <!-- cuadro oculto -->
+        <div class="fondo" id="ventana_informacion" style="display: none;">
+          <div class="caja" id="contenido"></div>
+        </div>
+
+        <a href="./agendar.html" class="btn-informacion btn--grande">
+          Agendar una Sesión
+        </a>
+      </div>
+    </section>
+
+    <footer class="pie_pagina">
+      <div class="pie_logo">✿ Valluna Estudio Fotográfico</div>
+      <p>2026 Valluna. Todos los derechos reservados.</p>
+       <p>Valeria Anguiano Marinez ✿ </p>
+    </footer>
+
+
+    <script src="./js/app.js"></script>
+    <script src="./js/recuadros.js"></script>
+  </body>
+</html>

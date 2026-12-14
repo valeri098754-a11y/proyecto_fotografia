@@ -645,3 +645,47 @@ body {
     grid-template-columns: 1fr;
   }
 }
+/* contacto y ubicacion */
+.contenedor_contacto {
+  display: flex;
+  gap: 35px;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: left;
+  
+}
+
+.datos_contacto,
+.mapa_ubicacion {
+  flex: 1;
+  min-width: 280px;
+}
+
+.datos_contacto h3,
+.mapa_ubicacion h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: #3d2e2e;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #f4a7b9;
+  padding-bottom: 6px;
+}
+
+.datos_contacto p {
+  font-size: 0.95rem;
+  color: #4a3f3f;
+  line-height: 1.8;
+  margin-bottom: 8px;
+}
+
+.datos_contacto .btn-informacion {
+  margin-top: 15px;
+}
+
+.mapa_ubicacion iframe {
+  width: 100%;
+  height: 260px;
+  border: 2px solid #f4a7b9;
+  border-radius: 8px;
+}
